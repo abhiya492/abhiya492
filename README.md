@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header with Gradient Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Abhishek%20Singh&fontSize=90&fontAlignY=35&animation=twinkling&fontColor=gradient&desc=AWS%20Certified%20DevOps%20Engineer%20%7C%20Cloud%20Architect&descAlignY=55&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Abhishek%20Singh&fontSize=90&fontAlignY=35&animation=twinkling&fontColor=gradient&desc=AWS%20Certified%20Engineer%20%7C%20Cloud%20Architect&descAlignY=55&descSize=20" />
 
 <!-- Dynamic Typing Animation with Multiple Lines -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=1000&height=120&lines=AWS+Certified+DevOps+Engineer+%E2%98%81%EF%B8%8F+%7C+Cloud+Architect;Associate+SWE+%40+HabileLabs+%7C+Full+Stack+Developer;Kubernetes+%7C+CI%2FCD+%7C+Microservices+%7C+System+Design;99.9%25+Uptime+%7C+20%25+Cost+Reduction+%7C+100%2B+Users+%F0%9F%9A%80;Building+Production-Grade+Scalable+Systems+%F0%9F%92%BB)](https://git.io/typing-svg)
